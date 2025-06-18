@@ -7,7 +7,7 @@ import Features from './component/Features';
 import Grid from './component/Grid';
 import CardSlider from './component/CardSlider';
 import VideoSection from './component/VideoSection';
-import FaqSection from './component/Faqsection';
+import FAQSection from './component/Faqsection';
 import SubscribeSection from './component/SubscribeSection';
 
 import Footer from './component/Footer';
@@ -26,7 +26,7 @@ function App() {
         <Grid />
         <CardSlider />
         <VideoSection />
-        <FaqSection />
+      <FAQSection />
         <SubscribeSection />
         <Footer />
        
